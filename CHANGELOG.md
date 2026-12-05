@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.9.1](https://github.com/Jnig/fastify-flux/compare/v4.9.0...v4.9.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **ci:** use pnpm -r instead of -ws in release-please workflow ([8758eb7](https://github.com/Jnig/fastify-flux/commit/8758eb7c735a53296dc8cd819f7b837e92de5cc4))
+
 ## [4.9.0](https://github.com/Jnig/fastify-flux/compare/v4.8.0...v4.9.0) (2026-12-05)
 
 
