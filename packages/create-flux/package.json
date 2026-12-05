@@ -39,7 +39,7 @@
     "templates/"
   ],
   "engines": {
-    "node": "v26.14.0"
+    "node": ">=22.22.0"
   },
   "version": "0.0.1"
 }

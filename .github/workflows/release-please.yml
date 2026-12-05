@@ -29,7 +29,7 @@ jobs:
           pnpm install
           pnpm -r --filter='./packages/*' build
           ./bin/copy-templates.sh
-          pnpm pkg set version=${{ steps.release.outputs.major }}.${{ steps.release.outputs.minor }}.${{ steps.release.outputs.patch }} -ws
+          pnpm -r --filter='./packages/*' pkg set version=${{ steps.release.outputs.major }}.${{ steps.release.outputs.minor }}.${{ steps.release.outputs.patch }}
         if: ${{ steps.release.outputs.release_created }}
       - name: Publish packages
         run: |
