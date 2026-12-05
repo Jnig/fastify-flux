@@ -100,12 +100,14 @@ function handleUnion(type: Type) {
   if (enums.length) {
     return {
       type: 'string',
-      enum: enums.map((x) =>
-        x
-          .getText()
-          .replace(/[\'\"]/gi, '')
-          .trim(),
-      ),
+      enum: enums
+        .map((x) =>
+          x
+            .getText()
+            .replace(/[\'\"]/gi, '')
+            .trim(),
+        )
+        .sort(),
     };
   }
 

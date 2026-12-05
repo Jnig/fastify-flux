@@ -41,6 +41,10 @@ interface enumSample {
   barcode: 'code128' | 'qr';
 }
 
+interface unsortedEnumSample {
+  status: 'zebra' | 'alpha' | 'middle';
+}
+
 import { Controller, Get } from '../../../../common/dist';
 
 @Controller('/v2', { tags: ['v2'] })
@@ -52,8 +56,9 @@ export class V2Controller {
     s4: simple[],
     s5: complex,
     s6: enumSample,
-    s7: s.importedInterface
-    s8: NotExistingInterface
+    s7: s.importedInterface,
+    s8: NotExistingInterface,
+    s9: unsortedEnumSample
   ): Promise<any> {
     return { id: 1, checked: true, mixed: 'foo' };
   }

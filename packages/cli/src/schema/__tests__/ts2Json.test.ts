@@ -34,6 +34,11 @@ test('enum sample', () => {
   expect(result).toMatchSnapshot()
 })
 
+test('enum values are sorted alphabetically', () => {
+  const result = ts2JsonTest(file, 0, 8)
+  expect(result.properties.status.enum).toEqual(['alpha', 'middle', 'zebra'])
+})
+
 test('imported', () => {
   const result = ts2JsonTest(file, 0, 6)
   expect(result).toMatchSnapshot()
