@@ -36,10 +36,15 @@ export async function generateMeta(changedFile?: string) {
   }
 
   const config = await getConfig();
-  const controllers = await fg(join(config.entry, '/**/*[cC]ontroller.ts'), {
-    absolute: true,
-    markDirectories: true,
-  });
+  // fast-glob returns files in a varying order. The type checker numbers string literal types in
+  // the order it meets them, and mapped types (Partial, Omit, ...) list their keys in that order,
+  // so an unsorted list makes the generated schemas and SDK differ between runs.
+  const controllers = (
+    await fg(join(config.entry, '/**/*[cC]ontroller.ts'), {
+      absolute: true,
+      markDirectories: true,
+    })
+  ).sort();
 
   const results = await pMap(
     controllers,
