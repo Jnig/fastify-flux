@@ -27,7 +27,7 @@
     "execa": "10.2.1",
     "fast-glob": "3.3.3",
     "lodash": "4.18.1",
-    "p-map": "7.1.1",
+    "p-map": "7.1.2",
     "pidtree": "1.0.0",
     "source-map-support": "0.5.21",
     "swagger-typescript-api": "13.15.0",
