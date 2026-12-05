@@ -3,5 +3,8 @@ export default {
   preset: 'ts-jest',
   testEnvironment: 'node',
   rootDir: 'src/',
-  testPathIgnorePatterns: ["sample-*"]
+  testPathIgnorePatterns: ["sample-*"],
+  moduleNameMapper: {
+    '^(\\.{1,2}/.*)\\.js$': '$1',
+  },
 };

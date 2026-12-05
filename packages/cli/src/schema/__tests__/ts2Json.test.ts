@@ -1,4 +1,4 @@
-import { ts2JsonTest } from "../ts2Json";
+import { ts2JsonTest } from "../ts2Json.js";
 
 
 const file = 'src/schema/__tests__/sample-interface.ts';
