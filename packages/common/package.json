@@ -19,15 +19,15 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@fastify/swagger": "9.7.0",
-    "@fastify/swagger-ui": "5.2.5",
+    "@fastify/swagger": "9.9.5",
+    "@fastify/swagger-ui": "6.1.5",
     "@types/jest": "30.0.0",
-    "@types/lodash": "4.17.24",
+    "@types/lodash": "4.17.28",
     "esbuild-jest": "0.5.0",
-    "fastify": "5.8.4",
-    "jest": "30.3.0",
-    "ts-jest": "29.4.9",
-    "typescript": "6.0.3"
+    "fastify": "5.12.8",
+    "jest": "30.5.2",
+    "ts-jest": "29.4.15",
+    "typescript": "7.0.2"
   },
   "peerDependencies": {
     "@fastify/swagger": "8.15.0",
@@ -38,7 +38,7 @@
     "dist"
   ],
   "dependencies": {
-    "fastify-plugin": "5.1.0",
+    "fastify-plugin": "6.0.1",
     "lodash": "4.18.1"
   },
   "version": "0.0.1"
