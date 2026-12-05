@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.9.2](https://github.com/Jnig/fastify-flux/compare/v4.9.1...v4.9.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **cli:** sort controller files so generated schemas are stable ([fc5f733](https://github.com/Jnig/fastify-flux/commit/fc5f7335360552a006f329b47527c3a95189068f))
+* **deps:** update dependency esbuild to v0.28.2 ([#131](https://github.com/Jnig/fastify-flux/issues/131)) ([3963e21](https://github.com/Jnig/fastify-flux/commit/3963e21ad0602b5756f9a1332cf04c49904260ce))
+
 ## [4.9.1](https://github.com/Jnig/fastify-flux/compare/v4.9.0...v4.9.1) (2026-12-05)
 
 
