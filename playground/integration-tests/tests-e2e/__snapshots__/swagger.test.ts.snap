@@ -146,7 +146,6 @@ exports[`schema 1`] = `
           },
           "user": {
             "additionalProperties": false,
-            "nullable": true,
             "properties": {
               "id": {
                 "type": "number",
@@ -159,11 +158,13 @@ exports[`schema 1`] = `
               "id",
               "name",
             ],
-            "type": "object",
+            "type": [
+              "object",
+              "null",
+            ],
           },
           "userNull": {
             "additionalProperties": false,
-            "nullable": true,
             "properties": {
               "id": {
                 "type": "number",
@@ -176,7 +177,10 @@ exports[`schema 1`] = `
               "id",
               "name",
             ],
-            "type": "object",
+            "type": [
+              "object",
+              "null",
+            ],
           },
         },
         "required": [
@@ -266,7 +270,6 @@ exports[`schema 1`] = `
           },
           "objectNull": {
             "additionalProperties": false,
-            "nullable": true,
             "properties": {
               "id": {
                 "type": "number",
@@ -279,11 +282,13 @@ exports[`schema 1`] = `
               "id",
               "name",
             ],
-            "type": "object",
+            "type": [
+              "object",
+              "null",
+            ],
           },
           "objectNullUndefined": {
             "additionalProperties": false,
-            "nullable": true,
             "properties": {
               "id": {
                 "type": "number",
@@ -296,11 +301,13 @@ exports[`schema 1`] = `
               "id",
               "name",
             ],
-            "type": "object",
+            "type": [
+              "object",
+              "null",
+            ],
           },
           "objectNullUndefined2": {
             "additionalProperties": false,
-            "nullable": true,
             "properties": {
               "id": {
                 "type": "number",
@@ -313,7 +320,10 @@ exports[`schema 1`] = `
               "id",
               "name",
             ],
-            "type": "object",
+            "type": [
+              "object",
+              "null",
+            ],
           },
           "objectUndefined": {
             "additionalProperties": false,
@@ -350,7 +360,7 @@ exports[`schema 1`] = `
     "title": "Api",
     "version": "",
   },
-  "openapi": "3.0.3",
+  "openapi": "3.1.0",
   "paths": {
     "/inputs/empty-query": {
       "get": {
@@ -379,8 +389,10 @@ exports[`schema 1`] = `
             "name": "n",
             "required": true,
             "schema": {
-              "nullable": true,
-              "type": "number",
+              "type": [
+                "number",
+                "null",
+              ],
             },
           },
           {
@@ -388,8 +400,10 @@ exports[`schema 1`] = `
             "name": "n2",
             "required": false,
             "schema": {
-              "nullable": true,
-              "type": "number",
+              "type": [
+                "number",
+                "null",
+              ],
             },
           },
         ],
@@ -596,7 +610,6 @@ exports[`schema 1`] = `
                     },
                     "user": {
                       "additionalProperties": false,
-                      "nullable": true,
                       "properties": {
                         "id": {
                           "type": "number",
@@ -609,11 +622,13 @@ exports[`schema 1`] = `
                         "id",
                         "name",
                       ],
-                      "type": "object",
+                      "type": [
+                        "object",
+                        "null",
+                      ],
                     },
                     "userNull": {
                       "additionalProperties": false,
-                      "nullable": true,
                       "properties": {
                         "id": {
                           "type": "number",
@@ -626,7 +641,10 @@ exports[`schema 1`] = `
                         "id",
                         "name",
                       ],
-                      "type": "object",
+                      "type": [
+                        "object",
+                        "null",
+                      ],
                     },
                   },
                   "required": [
@@ -807,7 +825,6 @@ exports[`schema 1`] = `
                     },
                     "objectNull": {
                       "additionalProperties": false,
-                      "nullable": true,
                       "properties": {
                         "id": {
                           "type": "number",
@@ -820,11 +837,13 @@ exports[`schema 1`] = `
                         "id",
                         "name",
                       ],
-                      "type": "object",
+                      "type": [
+                        "object",
+                        "null",
+                      ],
                     },
                     "objectNullUndefined": {
                       "additionalProperties": false,
-                      "nullable": true,
                       "properties": {
                         "id": {
                           "type": "number",
@@ -837,11 +856,13 @@ exports[`schema 1`] = `
                         "id",
                         "name",
                       ],
-                      "type": "object",
+                      "type": [
+                        "object",
+                        "null",
+                      ],
                     },
                     "objectNullUndefined2": {
                       "additionalProperties": false,
-                      "nullable": true,
                       "properties": {
                         "id": {
                           "type": "number",
@@ -854,7 +875,10 @@ exports[`schema 1`] = `
                         "id",
                         "name",
                       ],
-                      "type": "object",
+                      "type": [
+                        "object",
+                        "null",
+                      ],
                     },
                     "objectUndefined": {
                       "additionalProperties": false,

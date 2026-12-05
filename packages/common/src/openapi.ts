@@ -32,6 +32,7 @@ export function openapi(
       },
     },
     openapi: {
+      openapi: '3.1.0',
       info: {
         title: 'Api',
         description: '',
