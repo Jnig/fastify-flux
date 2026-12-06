@@ -31,7 +31,7 @@
     "@typescript-eslint/parser": "8.59.2",
     "axios": "1.22.0",
     "esbuild": "0.28.2",
-    "eslint": "10.3.0",
+    "eslint": "10.16.0",
     "fastify-flux-cli": "workspace:*",
     "jest": "30.5.2",
     "pino-pretty": "13.1.3",
