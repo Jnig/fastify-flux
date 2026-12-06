@@ -45,8 +45,8 @@ importers:
         specifier: 4.18.1
         version: 4.18.1
       p-map:
-        specifier: 7.1.1
-        version: 7.1.1
+        specifier: 7.1.2
+        version: 7.1.2
       pidtree:
         specifier: 1.0.0
         version: 1.0.0
@@ -3407,8 +3407,8 @@ packages:
     resolution: {integrity: sha512-tkAQEw8ysMzmkhgw8k+1U/iPhWNhykKnSk4Rd5zLoPJCuJaGRPo6YposrZgaxHKzDHdDWWZvE/Sk7hsL2X/CpQ==}
     engines: {node: '>=18'}
 
-  p-map@7.1.1:
-    resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
+  p-map@7.1.2:
+    resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
   p-try@2.2.0:
@@ -7718,7 +7718,7 @@ snapshots:
 
   p-map@7.0.4: {}
 
-  p-map@7.1.1: {}
+  p-map@7.1.2: {}
 
   p-try@2.2.0: {}
 
