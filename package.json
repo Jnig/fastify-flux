@@ -17,5 +17,5 @@
     "@commitlint/config-conventional": "21.3.0",
     "husky": "9.1.7"
   },
-  "version": "4.9.2"
+  "version": "4.9.3"
 }
