@@ -89,8 +89,8 @@ importers:
         version: 4.18.1
     devDependencies:
       '@fastify/swagger':
-        specifier: 9.9.5
-        version: 9.9.5(supports-color@8.1.1)
+        specifier: 9.10.0
+        version: 9.10.0(supports-color@8.1.1)
       '@fastify/swagger-ui':
         specifier: 6.1.5
         version: 6.1.5
@@ -175,8 +175,8 @@ importers:
   playground/integration-tests:
     dependencies:
       '@fastify/swagger':
-        specifier: 9.9.5
-        version: 9.9.5(supports-color@8.1.1)
+        specifier: 9.10.0
+        version: 9.10.0(supports-color@8.1.1)
       fastify:
         specifier: 5.12.8
         version: 5.12.8
@@ -233,8 +233,8 @@ importers:
   playground/template-prisma:
     dependencies:
       '@fastify/swagger':
-        specifier: 9.9.5
-        version: 9.9.5(supports-color@8.1.1)
+        specifier: 9.10.0
+        version: 9.10.0(supports-color@8.1.1)
       '@fastify/swagger-ui':
         specifier: 6.1.5
         version: 6.1.5
@@ -835,8 +835,8 @@ packages:
   '@fastify/swagger-ui@6.1.5':
     resolution: {integrity: sha512-OZaIUEbuAO6rb7+j80rie/FppKmT0xlLxjBVjCaTuu3JLEnhqKxycTCPkZxH3jiVA8jLDzTrENVaANUQX/y94w==}
 
-  '@fastify/swagger@9.9.5':
-    resolution: {integrity: sha512-2X/MXoTv3Jhxegju9DwjOTKcDT86q0SDPIuuZDx9DHfRsHzpVfxVIXzP73X+qcEA1j7N+k7Cm95h9esGy/oBgA==}
+  '@fastify/swagger@9.10.0':
+    resolution: {integrity: sha512-29BHpYYAApaxRmdi/yFFmVNihO//RpNl2OkJmkAKsThioo/j4E110DwWDCzje75NlHS/n0YsbnJt7boJfJG4dA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -4668,7 +4668,7 @@ snapshots:
       rfdc: 1.4.1
       yaml: 2.9.1
 
-  '@fastify/swagger@9.9.5(supports-color@8.1.1)':
+  '@fastify/swagger@9.10.0(supports-color@8.1.1)':
     dependencies:
       fastify-plugin: 6.0.1
       json-schema-resolver: 3.0.0(supports-color@8.1.1)
