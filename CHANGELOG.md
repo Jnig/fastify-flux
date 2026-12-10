@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.9.3](https://github.com/Jnig/fastify-flux/compare/v4.9.2...v4.9.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fs-extra to v11.4.1 ([0869b6a](https://github.com/Jnig/fastify-flux/commit/0869b6a38e1c826c1b995e44feed6e32a7a3a4aa))
+* **deps:** update dependency p-map to v7.1.2 ([#136](https://github.com/Jnig/fastify-flux/issues/136)) ([e3b6bae](https://github.com/Jnig/fastify-flux/commit/e3b6bae12fdf97c2b6f625e4e1abfcaa5c5ee4fe))
+* **deps:** update prisma monorepo to v7.10.1 ([9c8eae6](https://github.com/Jnig/fastify-flux/commit/9c8eae6b295d856c7da42fc775e4ae3bc7c6c39c))
+
 ## [4.9.2](https://github.com/Jnig/fastify-flux/compare/v4.9.1...v4.9.2) (2026-12-05)
 
 
