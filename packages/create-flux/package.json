@@ -28,7 +28,7 @@
   "devDependencies": {
     "@types/fs-extra": "11.0.4",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "jest": "30.5.2",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3"
@@ -39,7 +39,7 @@
     "templates/"
   ],
   "engines": {
-    "node": "v26.14.0"
+    "node": "26.15.0"
   },
   "version": "0.0.1"
 }
