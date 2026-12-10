@@ -23,6 +23,6 @@
   "devDependencies": {
     "@types/node": "26.6.11",
     "fastify-flux-cli": "4.9.2",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   }
 }
