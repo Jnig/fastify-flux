@@ -20,7 +20,7 @@
     "@fastify/swagger": "9.9.5",
     "@fastify/swagger-ui": "6.1.5",
     "@prisma/client": "7.10.1",
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "fastify-flux": "workspace:*",
     "tsconfig-paths": "4.2.0"
   },
