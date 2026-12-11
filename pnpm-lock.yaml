@@ -104,8 +104,8 @@ importers:
         specifier: 0.5.0
         version: 0.5.0(esbuild@0.28.2)(supports-color@8.1.1)
       fastify:
-        specifier: 5.12.8
-        version: 5.12.8
+        specifier: 5.12.9
+        version: 5.12.9
       jest:
         specifier: 30.5.2
         version: 30.5.2(@types/node@26.6.11)(supports-color@8.1.1)
@@ -178,8 +178,8 @@ importers:
         specifier: 9.9.5
         version: 9.9.5(supports-color@8.1.1)
       fastify:
-        specifier: 5.12.8
-        version: 5.12.8
+        specifier: 5.12.9
+        version: 5.12.9
       fastify-flux:
         specifier: workspace:*
         version: link:../../packages/common
@@ -242,8 +242,8 @@ importers:
         specifier: 7.10.1
         version: 7.10.1(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(typescript@6.0.3))(typescript@6.0.3)
       fastify:
-        specifier: 5.12.8
-        version: 5.12.8
+        specifier: 5.12.9
+        version: 5.12.9
       fastify-flux:
         specifier: workspace:*
         version: link:../../packages/common
@@ -2385,8 +2385,8 @@ packages:
   fastify-plugin@6.0.1:
     resolution: {integrity: sha512-4wW4RxSmvPXLrh5mgQEiu43qU3bw44N2ss4FTkTkQIbprUhE+/s43QX0j/ttcztdWK7PEkHqVthdc5GdEGDvjA==}
 
-  fastify@5.12.8:
-    resolution: {integrity: sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==}
+  fastify@5.12.9:
+    resolution: {integrity: sha512-xyRcl5HTE58OhsiIVJv6spliW8tS8dRkBTrty6C39fFzFE2yx3hh1GFlEajmBTMzI9GPaPRw5M2p6iKy4c9PZg==}
 
   fastq@1.20.1:
     resolution: {integrity: sha512-GGToxJ/w1x32s/D2EKND7kTil4n8OVk/9mycTc4VDza13lOvpUZTGX3mFSCtV9ksdGBVzvsyAVLM6mHFThxXxw==}
@@ -6451,7 +6451,7 @@ snapshots:
 
   fastify-plugin@6.0.1: {}
 
-  fastify@5.12.8:
+  fastify@5.12.9:
     dependencies:
       '@fastify/ajv-compiler': 4.0.8
       '@fastify/error': 4.3.0

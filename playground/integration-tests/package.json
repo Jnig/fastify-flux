@@ -16,7 +16,7 @@
   "license": "ISC",
   "dependencies": {
     "@fastify/swagger": "9.9.5",
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "fastify-flux": "workspace:*",
     "source-map-support": "0.5.21",
     "tsconfig-paths": "4.2.0"
